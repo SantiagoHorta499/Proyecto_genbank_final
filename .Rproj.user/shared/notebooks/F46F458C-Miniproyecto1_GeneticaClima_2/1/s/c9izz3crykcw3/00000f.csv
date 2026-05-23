@@ -1,0 +1,16 @@
+"0","print(datos_analisis)
+"
+"1","[38;5;246m# A tibble: 3 × 8[39m
+"
+"1","  pais    n_seqs        pi temp_media_prom precip_anual_prom estac_temp_prom estac_precip_prom
+"
+"1","  [3m[38;5;246m<chr>[39m[23m    [3m[38;5;246m<int>[39m[23m     [3m[38;5;246m<dbl>[39m[23m           [3m[38;5;246m<dbl>[39m[23m             [3m[38;5;246m<dbl>[39m[23m           [3m[38;5;246m<dbl>[39m[23m             [3m[38;5;246m<dbl>[39m[23m
+"
+"1","[38;5;250m1[39m Canada     154 0.008[4m1[24m[4m6[24m             0.468              663.           10.2              40.2 
+"
+"1","[38;5;250m2[39m Germany     19 0.001[4m6[24m[4m9[24m             0.914              745.            5.94              9.71
+"
+"1","[38;5;250m3[39m USA        125 0.000[4m0[24m[4m2[24m[4m4[24m4           1.09              [4m1[24m196.            1.44             40.1 
+"
+"1","[38;5;246m# ℹ 1 more variable: n_puntos <int>[39m
+"

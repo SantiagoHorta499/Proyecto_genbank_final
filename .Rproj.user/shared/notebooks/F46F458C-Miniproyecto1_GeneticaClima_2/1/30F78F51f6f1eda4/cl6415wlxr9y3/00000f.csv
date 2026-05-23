@@ -1,0 +1,8 @@
+"0","datos_analisis <- inner_join(diversidad_pais, clima_pais, by = ""pais"")"
+"0","print(datos_analisis)"
+"1","[38;5;246m# A tibble: 0 × 8[39m
+"
+"1","[38;5;246m# ℹ 8 variables: pais <chr>, n_seqs <int>, pi <dbl>, temp_media_prom <dbl>,[39m
+"
+"1","[38;5;246m#   precip_anual_prom <dbl>, estac_temp_prom <dbl>, estac_precip_prom <dbl>, n_puntos <int>[39m
+"

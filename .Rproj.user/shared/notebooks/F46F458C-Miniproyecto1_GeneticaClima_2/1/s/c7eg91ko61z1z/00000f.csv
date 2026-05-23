@@ -1,0 +1,8 @@
+"0","alineamiento <- msa(seqs_fasta, method = ""ClustalW"")"
+"1","use default substitution matrix
+"
+"0","seq_matriz <- msaConvert(alineamiento, type = ""ape::DNAbin"")"
+"0","seq_matriz <- as.DNAbin(alineamiento) # convertimos el alineamiento en una matriz"
+"2","Error en as.DNAbin(alineamiento): 
+  no se pudo encontrar la función ""as.DNAbin""
+"

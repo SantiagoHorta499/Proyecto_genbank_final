@@ -1,0 +1,3 @@
+"0","# Leer las secuencias"
+"0","seqs_fasta <- readDNAStringSet(""data/Delia_platuraCOI.fasta"")"
+"0",""

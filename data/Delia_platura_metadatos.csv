@@ -1,0 +1,474 @@
+"","accession","localidad","lat_lon","fecha","año","mes","estacion","pais","lat","lon"
+"1","PV080887.1","USA: Hawaii, Maunakea","19.81084 N 155.47739 W",2019-05-29,2019,5,"Primavera","USA",19.81084,-155.47739
+"2","PV080859.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.469
+"3","PV080850.1","USA: Hawaii, Maunakea","19.75723 N 155.44962 W",2021-08-12,2021,8,"Verano","USA",19.75723,-155.44962
+"4","PV080831.1","USA: Hawaii, Maunakea","19.76382 N 155.44998 W",2018-05-17,2018,5,"Primavera","USA",19.76382,-155.44998
+"5","PV080827.1","USA: Hawaii, Maunakea","19.81115 N 155.47453 W",2021-05-14,2021,5,"Primavera","USA",19.81115,-155.47453
+"6","PV080800.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-04,2019,4,"Primavera","USA",19.812,-155.477
+"7","PV080776.1","USA: Hawaii, Maunakea","19.82547 N 155.47475 W",2018-09-07,2018,9,"Otoño","USA",19.82547,-155.47475
+"8","PV080773.1","USA: Hawaii, Maunakea","19.79376 N 155.46463 W",2021-05-14,2021,5,"Primavera","USA",19.79376,-155.46463
+"9","PV080770.1","USA: Hawaii, Maunakea, OMKM TMT01; TMT
+                     Access Road (After Shrine)","19.831 N 155.481 W",2019-04-04,2019,4,"Primavera","USA",19.831,-155.481
+"10","PV080762.1","USA: Hawaii, Maunakea","19.82464 N 155.47453 W",2018-05-17,2018,5,"Primavera","USA",19.82464,-155.47453
+"11","PV080752.1","USA: Hawaii, Maunakea, OMKM Poli07;
+                     Pu'upoliahu Cindercone Base","19.824 N 155.48 W",2019-04-04,2019,4,"Primavera","USA",19.824,-155.48
+"12","PV080745.1","USA: Hawaii, Maunakea","19.76136 N 155.45552 W",2019-09-18,2019,9,"Otoño","USA",19.76136,-155.45552
+"13","PV080740.1","USA: Hawaii, Maunakea","19.82408 N 155.48022 W",2018-06-21,2018,6,"Verano","USA",19.82408,-155.48022
+"14","PV080730.1","USA: Hawaii, Maunakea","19.80271 N 155.4554 W",2018-09-07,2018,9,"Otoño","USA",19.80271,-155.4554
+"15","PV080706.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.469
+"16","PV080654.1","USA: Hawaii, Maunakea","19.75529 N 155.44196 W",2021-05-14,2021,5,"Primavera","USA",19.75529,-155.44196
+"17","PV080640.1","USA: Hawaii, Maunakea","19.81163 N 155.47797 W",2021-05-13,2021,5,"Primavera","USA",19.81163,-155.47797
+"18","PV080632.1","USA: Hawaii, Maunakea","19.76149 N 155.4546 W",2018-05-16,2018,5,"Primavera","USA",19.76149,-155.4546
+"19","PV080629.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-04,2019,4,"Primavera","USA",19.812,-155.477
+"20","PV080625.1","USA: Hawaii, Maunakea, ~45 deg. Slope;
+                     Pu'ukea East; Med. Cinder","19.825 N 155.469 W",2018-05-17,2018,5,"Primavera","USA",19.825,-155.469
+"21","PV080620.1","USA: Hawaii, Maunakea, N. VLBA 2","19.803 N 155.455 W",2019-04-04,2019,4,"Primavera","USA",19.803,-155.455
+"22","PV080576.1","USA: Hawaii, Maunakea","19.82572 N 155.4749 W",2021-05-13,2021,5,"Primavera","USA",19.82572,-155.4749
+"23","PV080562.1","USA: Hawaii, Maunakea","19.83107 N 155.48082 W",2018-06-21,2018,6,"Verano","USA",19.83107,-155.48082
+"24","PV080533.1","USA: Hawaii, Maunakea","19.76251 N 155.4566 W",2018-05-17,2018,5,"Primavera","USA",19.76251,-155.4566
+"25","PV080527.1","USA: Hawaii, Maunakea","19.81102 N 155.47716 W",2021-05-13,2021,5,"Primavera","USA",19.81102,-155.47716
+"26","PV080526.1","USA: Hawaii, Maunakea","19.82572 N 155.4749 W",2021-05-14,2021,5,"Primavera","USA",19.82572,-155.4749
+"27","PV080507.1","USA: Hawaii, Maunakea","19.81084 N 155.47745 W",2021-05-13,2021,5,"Primavera","USA",19.81084,-155.47745
+"28","PV080489.1","USA: Hawaii, Maunakea, OMKM Poli07;
+                     Pu'upoliahu Cindercone Base","19.824 N 155.48 W",2019-04-03,2019,4,"Primavera","USA",19.824,-155.48
+"29","PV080481.1","USA: Hawaii, Maunakea","19.82572 N 155.4749 W",2021-05-14,2021,5,"Primavera","USA",19.82572,-155.4749
+"30","PV080461.1","USA: Hawaii, Maunakea, OMKM Poli07;
+                     Pu'upoliahu Cindercone Base","19.824 N 155.48 W",2019-04-04,2019,4,"Primavera","USA",19.824,-155.48
+"31","PV080457.1","USA: Hawaii, Maunakea, Pu'uhao'uki; Med.
+                     Cinder","19.825 N 155.475 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.475
+"32","PV080439.1","USA: Hawaii, Maunakea, N. VLBA 2","19.803 N 155.455 W",2019-04-04,2019,4,"Primavera","USA",19.803,-155.455
+"33","PV080432.1","USA: Hawaii, Maunakea","19.81115 N 155.47453 W",2021-05-13,2021,5,"Primavera","USA",19.81115,-155.47453
+"34","PV080430.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.469
+"35","PV080428.1","USA: Hawaii, Maunakea","19.81148 N 155.47787 W",2021-08-13,2021,8,"Verano","USA",19.81148,-155.47787
+"36","PV080423.1","USA: Hawaii, Maunakea, VLBA; Med. Cinder,
+                     Boulders, Ash","19.802 N 155.456 W",2018-05-16,2018,5,"Primavera","USA",19.802,-155.456
+"37","PV080422.1","USA: Hawaii, Maunakea","19.82501 N 155.46857 W",2018-05-17,2018,5,"Primavera","USA",19.82501,-155.46857
+"38","PV080387.1","USA: Hawaii, Maunakea","19.81115 N 155.47453 W",2021-05-13,2021,5,"Primavera","USA",19.81115,-155.47453
+"39","PV080383.1","USA: Hawaii, Maunakea","19.7639 N 155.45032 W",2018-10-24,2018,10,"Otoño","USA",19.7639,-155.45032
+"40","PV080377.1","USA: Hawaii, Maunakea, Along R1; Vegetation
+                     Thicket Below Road","19.757 N 155.45 W",2019-04-03,2019,4,"Primavera","USA",19.757,-155.45
+"41","PV080338.1","USA: Hawaii, Maunakea, HP Upper Left;
+                     Mamane and Grasses","19.761 N 155.455 W",2018-05-16,2018,5,"Primavera","USA",19.761,-155.455
+"42","PV080326.1","USA: Hawaii, Maunakea","19.82169 N 155.4706 W",2018-05-17,2018,5,"Primavera","USA",19.82169,-155.4706
+"43","PV080283.1","USA: Hawaii, Maunakea","19.75483 N 155.4415 W",2021-04-10,2021,4,"Primavera","USA",19.75483,-155.4415
+"44","PV080273.1","USA: Hawaii, Maunakea","19.82838 N 155.47992 W",2018-06-21,2018,6,"Verano","USA",19.82838,-155.47992
+"45","PV080264.1","USA: Hawaii, Maunakea","19.8302 N 155.48035 W",2019-05-30,2019,5,"Primavera","USA",19.8302,-155.48035
+"46","PV080260.1","USA: Hawaii, Maunakea, OMKM Poli07;
+                     Pu'upoliahu Cindercone Base","19.824 N 155.48 W",2019-04-04,2019,4,"Primavera","USA",19.824,-155.48
+"47","PV080250.1","USA: Hawaii, Maunakea, ~45 deg. Slope;
+                     Pu'ukea East; Med. Cinder","19.825 N 155.469 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.469
+"48","PV080249.1","USA: Hawaii, Maunakea","19.8256 N 155.47498 W",2021-04-11,2021,4,"Primavera","USA",19.8256,-155.47498
+"49","PV080241.1","USA: Hawaii, Maunakea","19.82805 N 155.4793 W",2021-06-09,2021,6,"Verano","USA",19.82805,-155.4793
+"50","PV080218.1","USA: Hawaii, Maunakea","19.76367 N 155.45908 W",2018-10-24,2018,10,"Otoño","USA",19.76367,-155.45908
+"51","PV080188.1","USA: Hawaii, Maunakea, Pu'uwekiu; Med.
+                     Cinder","19.822 N 155.471 W",2018-05-16,2018,5,"Primavera","USA",19.822,-155.471
+"52","PV080170.1","USA: Hawaii, Maunakea","19.81173 N 155.47734 W",2021-06-10,2021,6,"Verano","USA",19.81173,-155.47734
+"53","PV080165.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-03,2019,4,"Primavera","USA",19.812,-155.477
+"54","PV080157.1","USA: Hawaii, Maunakea, HP Lower Right;
+                     Mamane and Grasses","19.76 N 155.457 W",2018-05-16,2018,5,"Primavera","USA",19.76,-155.457
+"55","PV080151.1","USA: Hawaii, Maunakea","19.8118 N 155.47743 W",2021-04-11,2021,4,"Primavera","USA",19.8118,-155.47743
+"56","PV080139.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.469
+"57","PV080138.1","USA: Hawaii, Maunakea, Along R1","19.758 N 155.447 W",2019-04-01,2019,4,"Primavera","USA",19.758,-155.447
+"58","PV080137.1","USA: Hawaii, Maunakea, VLBA; Med. Cinder,
+                     Boulders, Ash","19.802 N 155.456 W",2018-05-16,2018,5,"Primavera","USA",19.802,-155.456
+"59","PV080097.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-03,2019,4,"Primavera","USA",19.812,-155.477
+"60","PV080075.1","USA: Hawaii, Maunakea","19.79477 N 155.45807 W",2018-09-07,2018,9,"Otoño","USA",19.79477,-155.45807
+"61","PV080040.1","USA: Hawaii, Maunakea","19.7671 N 155.45784 W",2021-05-13,2021,5,"Primavera","USA",19.7671,-155.45784
+"62","PV080031.1","USA: Hawaii, Maunakea","19.81105 N 155.47713 W",2021-08-13,2021,8,"Verano","USA",19.81105,-155.47713
+"63","PV080009.1","USA: Hawaii, Maunakea, N. VLBA 2","19.803 N 155.455 W",2019-04-03,2019,4,"Primavera","USA",19.803,-155.455
+"64","PV080005.1","USA: Hawaii, Maunakea","19.81105 N 155.47713 W",2021-08-13,2021,8,"Verano","USA",19.81105,-155.47713
+"65","PV080001.1","USA: Hawaii, Maunakea","19.8112 N 155.47702 W",2020-06-04,2020,6,"Verano","USA",19.8112,-155.47702
+"66","PV080000.1","USA: Hawaii, Maunakea","19.76251 N 155.4566 W",2018-05-16,2018,5,"Primavera","USA",19.76251,-155.4566
+"67","PV079982.1","USA: Hawaii, Maunakea","19.76251 N 155.4566 W",2018-05-16,2018,5,"Primavera","USA",19.76251,-155.4566
+"68","PV079978.1","USA: Hawaii, Maunakea","19.82838 N 155.47992 W",2018-06-21,2018,6,"Verano","USA",19.82838,-155.47992
+"69","PV079971.1","USA: Hawaii, Maunakea","19.75768 N 155.45091 W",2019-05-30,2019,5,"Primavera","USA",19.75768,-155.45091
+"70","PV079969.1","USA: Hawaii, Maunakea","19.82415 N 155.4772 W",2018-06-21,2018,6,"Verano","USA",19.82415,-155.4772
+"71","PV079959.1","USA: Hawaii, Maunakea","19.81165 N 155.47797 W",2021-06-10,2021,6,"Verano","USA",19.81165,-155.47797
+"72","PV079951.1","USA: Hawaii, Maunakea","19.76087 N 155.45602 W",2018-06-18,2018,6,"Verano","USA",19.76087,-155.45602
+"73","PV079917.1","USA: Hawaii, Maunakea","19.81083 N 155.47746 W",2021-06-10,2021,6,"Verano","USA",19.81083,-155.47746
+"74","PV079907.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-03,2019,4,"Primavera","USA",19.812,-155.477
+"75","PV079899.1","USA: Hawaii, Maunakea","19.76153 N 155.45457 W",2019-05-30,2019,5,"Primavera","USA",19.76153,-155.45457
+"76","PV079894.1","USA: Hawaii, Maunakea","19.75829 N 155.4538 W",2020-06-02,2020,6,"Verano","USA",19.75829,-155.4538
+"77","PV079860.1","USA: Hawaii, Maunakea","19.82572 N 155.4749 W",2021-05-14,2021,5,"Primavera","USA",19.82572,-155.4749
+"78","PV079854.1","USA: Hawaii, Maunakea, HP Upper Left;
+                     Mamane and Grasses","19.761 N 155.455 W",2019-04-04,2019,4,"Primavera","USA",19.761,-155.455
+"79","PV079846.1","USA: Hawaii, Maunakea","19.82387 N 155.47997 W",2021-05-13,2021,5,"Primavera","USA",19.82387,-155.47997
+"80","PV079841.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.469
+"81","PV079830.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-03,2019,4,"Primavera","USA",19.812,-155.477
+"82","PV079773.1","USA: Hawaii, Maunakea","19.79572 N 155.4566 W",2018-06-20,2018,6,"Verano","USA",19.79572,-155.4566
+"83","PV079727.1","USA: Hawaii, Maunakea","19.81181 N 155.47742 W",2021-05-13,2021,5,"Primavera","USA",19.81181,-155.47742
+"84","PV079721.1","USA: Hawaii, Maunakea","19.75491 N 155.44164 W",2021-05-13,2021,5,"Primavera","USA",19.75491,-155.44164
+"85","PV079720.1","USA: Hawaii, Maunakea","19.82791 N 155.47934 W",2021-05-13,2021,5,"Primavera","USA",19.82791,-155.47934
+"86","PV079702.1","USA: Hawaii, Maunakea","19.82569 N 155.47488 W",2019-05-29,2019,5,"Primavera","USA",19.82569,-155.47488
+"87","PV079683.1","USA: Hawaii, Maunakea","19.81148 N 155.47787 W",2021-08-12,2021,8,"Verano","USA",19.81148,-155.47787
+"88","PV079679.1","USA: Hawaii, Maunakea, ~45 deg. Slope;
+                     Pu'ukea East; Med. Cinder","19.825 N 155.469 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.469
+"89","PV079678.1","USA: Hawaii, Maunakea","19.77661 N 155.4532 W",2021-05-13,2021,5,"Primavera","USA",19.77661,-155.4532
+"90","PV079676.1","USA: Hawaii, Maunakea","19.77053 N 155.45358 W",2018-10-24,2018,10,"Otoño","USA",19.77053,-155.45358
+"91","PV079665.1","USA: Hawaii, Maunakea","19.81084 N 155.47739 W",2019-05-29,2019,5,"Primavera","USA",19.81084,-155.47739
+"92","PV079645.1","USA: Hawaii, Maunakea","19.76027 N 155.4546 W",2019-05-29,2019,5,"Primavera","USA",19.76027,-155.4546
+"93","PV079639.1","USA: Hawaii, Maunakea, Burns Washout (Dry
+                     stream bed; sorted sediment)","19.793 N 155.465 W",2019-04-04,2019,4,"Primavera","USA",19.793,-155.465
+"94","PV079629.1","USA: Hawaii, Maunakea","19.82572 N 155.4749 W",2021-05-14,2021,5,"Primavera","USA",19.82572,-155.4749
+"95","PV079619.1","USA: Hawaii, Maunakea","19.75795 N 155.45157 W",2021-06-10,2021,6,"Verano","USA",19.75795,-155.45157
+"96","PV079618.1","USA: Hawaii, Maunakea","19.82408 N 155.48022 W",2018-06-21,2018,6,"Verano","USA",19.82408,-155.48022
+"97","PV079615.1","USA: Hawaii, Maunakea","19.75734 N 155.44484 W",2019-05-29,2019,5,"Primavera","USA",19.75734,-155.44484
+"98","PV079604.1","USA: Hawaii, Maunakea","19.78487 N 155.45422 W",2021-05-13,2021,5,"Primavera","USA",19.78487,-155.45422
+"99","PV079603.1","USA: Hawaii, Maunakea","19.82791 N 155.47934 W",2021-05-13,2021,5,"Primavera","USA",19.82791,-155.47934
+"100","PV079602.1","USA: Hawaii, Maunakea","19.82387 N 155.47997 W",2021-05-13,2021,5,"Primavera","USA",19.82387,-155.47997
+"101","PV079601.1","USA: Hawaii, Maunakea, Pu'uhao'uki; Med.
+                     Cinder","19.825 N 155.475 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.475
+"102","PV079585.1","USA: Hawaii, Maunakea, Pu'uhao'uki; Med.
+                     Cinder","19.825 N 155.475 W",2019-04-03,2019,4,"Primavera","USA",19.825,-155.475
+"103","PV079566.1","USA: Hawaii, Maunakea","19.81084 N 155.47739 W",2019-05-30,2019,5,"Primavera","USA",19.81084,-155.47739
+"104","PV079554.1","USA: Hawaii, Maunakea","19.81181 N 155.47742 W",2021-05-13,2021,5,"Primavera","USA",19.81181,-155.47742
+"105","PV079552.1","USA: Hawaii, Maunakea","19.80208 N 155.4558 W",2018-05-17,2018,5,"Primavera","USA",19.80208,-155.4558
+"106","PV079546.1","USA: Hawaii, Maunakea","19.8112 N 155.47702 W",2020-06-04,2020,6,"Verano","USA",19.8112,-155.47702
+"107","PV079542.1","USA: Hawaii, Maunakea, ~35 deg. Slope;
+                     Pu'ukea West; Med. Cinder","19.825 N 155.469 W",2019-04-03,2019,4,"Primavera","USA",19.825,-155.469
+"108","PV079515.1","USA: Hawaii, Maunakea, N. VLBA 2","19.803 N 155.455 W",2019-04-04,2019,4,"Primavera","USA",19.803,-155.455
+"109","PV079496.1","USA: Hawaii, Maunakea, Pull-off 3; Small
+                     Cinder; Ash; Piney-shrubs","19.764 N 155.454 W",2018-05-17,2018,5,"Primavera","USA",19.764,-155.454
+"110","PV079490.1","USA: Hawaii, Maunakea","19.82791 N 155.47934 W",2021-05-14,2021,5,"Primavera","USA",19.82791,-155.47934
+"111","PV079483.1","USA: Hawaii, Maunakea, N. VLBA 2","19.803 N 155.455 W",2019-04-04,2019,4,"Primavera","USA",19.803,-155.455
+"112","PV079474.1","USA: Hawaii, Maunakea","19.82398 N 155.48021 W",2019-05-29,2019,5,"Primavera","USA",19.82398,-155.48021
+"113","PV079461.1","USA: Hawaii, Maunakea","19.82569 N 155.47488 W",2019-05-29,2019,5,"Primavera","USA",19.82569,-155.47488
+"114","PV079459.1","USA: Hawaii, Maunakea, Pu'uhao'uki; Med.
+                     Cinder","19.825 N 155.475 W",2019-04-04,2019,4,"Primavera","USA",19.825,-155.475
+"115","PV079451.1","USA: Hawaii, Maunakea","19.82169 N 155.4706 W",2018-05-17,2018,5,"Primavera","USA",19.82169,-155.4706
+"116","PV079438.1","USA: Hawaii, Maunakea, HP Lower Left/Mid;
+                     Mamane, Grasses, Felled Logs","19.76 N 155.456 W",2018-05-16,2018,5,"Primavera","USA",19.76,-155.456
+"117","PV079429.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-04,2019,4,"Primavera","USA",19.812,-155.477
+"118","PV079427.1","USA: Hawaii, Maunakea","19.81181 N 155.47742 W",2021-05-14,2021,5,"Primavera","USA",19.81181,-155.47742
+"119","PV079416.1","USA: Hawaii, Maunakea, Along R1","19.756 N 155.45 W",2019-04-01,2019,4,"Primavera","USA",19.756,-155.45
+"120","PV079405.1","USA: Hawaii, Maunakea, ~45 deg. Slope;
+                     Pu'ukea East; Med. Cinder","19.825 N 155.469 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.469
+"121","PV079385.1","USA: Hawaii, Maunakea, Lake Waiau North","19.812 N 155.477 W",2019-04-03,2019,4,"Primavera","USA",19.812,-155.477
+"122","PV079375.1","USA: Hawaii, Maunakea, Pu'uhao'uki; Med.
+                     Cinder","19.825 N 155.475 W",2018-05-16,2018,5,"Primavera","USA",19.825,-155.475
+"123","PV079370.1","USA: Hawaii, Maunakea","19.75451 N 155.44067 W",2021-06-10,2021,6,"Verano","USA",19.75451,-155.44067
+"124","OQ622596.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-07,2018,8,"Verano","Canada",43.04,-81.13
+"125","OQ622595.1","Canada: Ontario, Lincoln","43.17 N 79.36 W",2018-08-03,2018,8,"Verano","Canada",43.17,-79.36
+"126","OQ622594.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-14,2018,8,"Verano","Canada",43.04,-81.13
+"127","OQ622592.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-14,2018,8,"Verano","Canada",43.04,-81.13
+"128","OQ622591.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-07,2018,8,"Verano","Canada",43.04,-81.13
+"129","OQ622590.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-08-17,2018,8,"Verano","Canada",43.19,-80.68
+"130","OQ622588.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-20,2018,8,"Verano","Canada",43.04,-81.13
+"131","OQ622587.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-08-14,2018,8,"Verano","Canada",43.04,-81.13
+"132","OQ622586.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-08-17,2018,8,"Verano","Canada",43.19,-80.68
+"133","OQ622585.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-07-24,2018,7,"Verano","Canada",43.04,-81.13
+"134","OQ622584.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"135","OQ622582.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"136","OQ622579.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"137","OQ622578.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"138","OQ622577.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"139","OQ622575.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"140","OQ622574.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"141","OQ622573.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-05-15,2018,5,"Primavera","Canada",43.04,-81.13
+"142","OQ622572.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"143","OQ622570.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"144","OQ622569.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"145","OQ622568.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"146","OQ622567.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"147","OQ622566.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"148","OQ622565.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"149","OQ622564.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-19,2018,6,"Verano","Canada",43.19,-80.68
+"150","OQ622563.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"151","OQ622561.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-06-05,2018,6,"Verano","Canada",43.04,-81.13
+"152","OQ622560.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-06-12,2018,6,"Verano","Canada",43.19,-80.68
+"153","OQ622559.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-07-09,2018,7,"Verano","Canada",43.04,-81.13
+"154","OQ622557.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-05-25,2018,5,"Primavera","Canada",43.19,-80.68
+"155","OQ622556.1","Canada: Ontario, Innerkip","43.19 N 80.68 W",2018-05-25,2018,5,"Primavera","Canada",43.19,-80.68
+"156","OQ622555.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-07-17,2018,7,"Verano","Canada",43.04,-81.13
+"157","OQ622554.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-07-17,2018,7,"Verano","Canada",43.04,-81.13
+"158","OQ622553.1","Canada: Ontario, Thorndale","43.04 N 81.13 W",2018-07-17,2018,7,"Verano","Canada",43.04,-81.13
+"159","OQ611442.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"160","OQ611422.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-23,2016,8,"Verano","Germany",50.621,6.988
+"161","OQ611389.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-10,2016,7,"Verano","Germany",50.621,6.988
+"162","OQ611357.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"163","OQ611333.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"164","OQ611288.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.617 N 7.002 E",2016-07-04,2016,7,"Verano","Germany",50.617,7.002
+"165","OQ611264.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"166","OQ611230.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"167","OQ611197.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-27,2016,7,"Verano","Germany",50.621,6.988
+"168","OQ611182.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-16,2016,8,"Verano","Germany",50.621,6.988
+"169","OQ611181.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-16,2016,8,"Verano","Germany",50.621,6.988
+"170","OQ611172.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.617 N 7.002 E",2016-07-04,2016,7,"Verano","Germany",50.617,7.002
+"171","OQ611167.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-07-06,2016,7,"Verano","Germany",50.621,6.988
+"172","OQ611162.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-09-01,2016,9,"Otoño","Germany",50.621,6.988
+"173","OQ611155.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.617 N 7.002 E",2016-07-04,2016,7,"Verano","Germany",50.617,7.002
+"174","OQ611153.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-13,2016,8,"Verano","Germany",50.621,6.988
+"175","OQ611129.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-23,2016,8,"Verano","Germany",50.621,6.988
+"176","OQ611121.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-16,2016,8,"Verano","Germany",50.621,6.988
+"177","OQ611090.1","Germany: North Rhine-Westphalia, Campus
+                     Klein Altendorf, Klein Altendorf 1","50.621 N 6.988 E",2016-08-23,2016,8,"Verano","Germany",50.621,6.988
+"178","OP028686.1","USA: Pennsylvania, Delaware County,
+                     Wallingford Township, Taylor Arboretum of Widener
+                     University","39.872 N 75.371 W",2021-05-04,2021,5,"Primavera","USA",39.872,-75.371
+"179","OP028640.1","USA: Pennsylvania, Delaware County,
+                     Wallingford Township, front gate of Taylor Arboretum","39.872 N 75.371 W",2021-06-09,2021,6,"Verano","USA",39.872,-75.371
+"180","MF762698.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"181","MF762471.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"182","MF762335.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"183","MF762055.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"184","MF762019.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"185","MF761911.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"186","MF761804.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"187","MF761789.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"188","MF761100.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"189","MF760986.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"190","MF760201.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"191","MF760189.1","Canada: Ontario, Rouge National Urban Park,
+                     North of Twyn Rivers Drive","43.811 N 79.162 W",2013-06-09,2013,6,"Verano","Canada",43.811,-79.162
+"192","MF760166.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"193","MF760055.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"194","MF760017.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"195","MF759866.1","Canada: Nova Scotia, Sable Island National
+                     Park Reserve, Environment Canada Weather Station","43.933 N 60.008 W",2014-07-28,2014,7,"Verano","Canada",43.933,-60.008
+"196","MF759713.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"197","MF759622.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"198","MF759126.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"199","MF758899.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"200","MF758522.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"201","MF758354.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"202","MF758057.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"203","MF758030.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"204","MF757925.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"205","MF757761.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"206","MF757378.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-06-20,2014,6,"Verano","Canada",49.001,-106.557
+"207","MF757341.1","Canada: Ontario, Thousand Islands National
+                     Park","44.453 N 75.865 W",2014-05-14,2014,5,"Primavera","Canada",44.453,-75.865
+"208","MF757242.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-06-20,2014,6,"Verano","Canada",49.001,-106.557
+"209","MF757061.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"210","MF757001.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"211","MF756624.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"212","MF756603.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"213","MF756565.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"214","MF756485.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-08-27,2014,8,"Verano","Canada",49.001,-106.557
+"215","MF755756.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"216","MF755531.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"217","MF637227.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"218","MF637150.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"219","MF636500.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"220","MF636247.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-06-20,2014,6,"Verano","Canada",49.001,-106.557
+"221","MF635192.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"222","MF634753.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"223","MF634694.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"224","MF634283.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"225","MF633858.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-14,2014,5,"Primavera","Canada",49.001,-106.557
+"226","MF633724.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-14,2014,5,"Primavera","Canada",49.001,-106.557
+"227","MF765262.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"228","MF765072.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"229","MF764858.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"230","MF764719.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"231","MF764596.1","Canada: Newfoundland and Labrador, Gros
+                     Morne National Park, Tablelands Trail","49.477 N 57.97 W",2013-07-20,2013,7,"Verano","Canada",49.477,-57.97
+"232","MF764302.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"233","MF764212.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-10-01,2014,10,"Otoño","Canada",49.001,-106.557
+"234","MF764159.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"235","MF764134.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"236","MF763780.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"237","MF763636.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"238","MF763511.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"239","MF763455.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"240","MF763324.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"241","MF763171.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-07-08,2014,7,"Verano","Canada",49.001,-106.557
+"242","MF641437.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-14,2014,5,"Primavera","Canada",49.001,-106.557
+"243","MF639962.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"244","MF639941.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-29,2014,5,"Primavera","Canada",49.001,-106.557
+"245","MF637663.1","Canada: Saskatchewan, Grasslands National
+                     Park, East Block","49.001 N 106.557 W",2014-05-14,2014,5,"Primavera","Canada",49.001,-106.557
+"246","OK065471.1","Finland: Uusimaa, Nylandia, Helsinki,
+                     Meilahti arboretum","60.192 N 24.894 E",2011-06-24,2011,6,"Verano","Finland",60.192,24.894
+"247","KM630811.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"248","KM630779.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"249","KM630775.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"250","KM630687.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"251","KM630521.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"252","KM630407.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"253","KM630393.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"254","KM630229.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"255","KM630180.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"256","KM630134.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"257","KM630047.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"258","KM629998.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"259","KM629836.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"260","KM629806.1","Canada: Saskatchewan, Prince Albert NP,
+                     Spruce River Highlands Trail","53.7125 N 106.048 W",2012-07-11,2012,7,"Verano","Canada",53.7125,-106.048
+"261","KM629767.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"262","KM629559.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"263","KM629452.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"264","KM629435.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"265","KM629361.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"266","KM629171.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"267","KM629140.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"268","KM628995.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 east of Chief Mountain","49.0649 N 113.779 W",2012-06-23,2012,6,"Verano","Canada",49.0649,-113.779
+"269","KM628935.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"270","KM628908.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"271","KM628621.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0875 N 113.883 W",2012-08-07,2012,8,"Verano","Canada",49.0875,-113.883
+"272","KM628578.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"273","KM628516.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"274","KM628464.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"275","KM628438.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"276","KM628354.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"277","KM628330.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"278","KM628249.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 east of Chief Mountain","49.0649 N 113.779 W",2012-06-23,2012,6,"Verano","Canada",49.0649,-113.779
+"279","KM628224.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"280","KM628071.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"281","KM627935.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"282","MZ610055.1","Finland: Savonia australis, Mikkeli,
+                     Tiusala","61.604 N 27.336 E",2010-07-02,2010,7,"Verano","Finland",61.604,27.336
+"283","KM627619.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0813 N 113.879 W",2012-06-23,2012,6,"Verano","Canada",49.0813,-113.879
+"284","KM627565.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"285","KM627506.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"286","KM627487.1","Canada: Alberta, Waterton Lakes NP, Red
+                     Rock Parkway","49.0875 N 113.883 W",2012-08-07,2012,8,"Verano","Canada",49.0875,-113.883
+"287","KM627474.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"288","KM627452.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"289","KM627390.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"290","KM627348.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"291","KM627089.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"292","KM626911.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"293","KM626865.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"294","KM626716.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"295","KM626608.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"296","KM626560.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"297","KM626180.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"298","KM626158.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"299","KM625744.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778
+"300","KM625392.1","Canada: Alberta, Waterton Lakes NP, Highway
+                     6 pulloff east of 2 Flags Lookout","49.065 N 113.778 W",2012-08-07,2012,8,"Verano","Canada",49.065,-113.778

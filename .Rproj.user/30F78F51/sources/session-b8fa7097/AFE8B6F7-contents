@@ -1,0 +1,546 @@
+---
+title: "Miniproyecto 1: Diversidad Genética + Variables Climáticas"
+subtitle: "Ejemplo con Drosophila melanogaster — WorldClim + GenBank"
+output: html_document
+date: "2026-05-05"
+---
+
+## Contexto:
+
+En las próximas semanas desarrollaremos una serie de miniproyectos con el objetivo de integrar y aplicar las habilidades que hemos construido hasta ahora: el uso de GitHub para organizar proyectos, la obtención de datos de repositorios públicos utilizando R, y el análisis exploratorio de datos (EDA). Estas herramientas nos permiten responder preguntas de investigación de manera organizada y reproducible!
+
+Hasta el momento hemos trabajado con datos provenientes de una sola fuente y hemos explorado conjuntos de datos individuales. A partir de ahora, avanzaremos hacia preguntas más complejas que requieren integrar múltiples tipos de datos provenientes de distintas fuentes, una práctica fundamental en investigación.
+
+En este taller seguirán una guía paso a paso para familiarizarse con este flujo de trabajo integrado. En la próxima sesión, cada estudiante desarrollará un miniproyecto similar basado en una pregunta de investigación propia.
+
+Como caso de estudio, en este ejemplo miniproyecto vamos a explorar si existe una relación entre la **diversidad genética** de una especie y las **condiciones climáticas** del lugar donde fue colectada. La pregunta guía para este ejemplo es:
+
+> Las poblaciones de *Drosophila melanogaster* muestran diferencias en diversidad de secuencias de COI según las variables climáticas de sus localidades de origen?
+
+Para responderla, necesitamos:
+
+1.  Descargar secuencias del gen Citocromo Oxidasa I (COI *barcode* mitocondrial) desde **GenBank** con sus coordenadas correspondientes
+2.  Obtener variables climáticas desde **WorldClim** para las coordenadas de colecta
+3.  Calcular un índice de diversidad genética por región
+4.  Explorar la relación entre diversidad y clima (EDA)
+5.  Subir los datos y resultados a GitHub desde R
+
+Esta estructura es exactamente la que ustedes replicarán con la especie y la pregunta de su elección.
+
+------------------------------------------------------------------------
+
+```{r setup, include=FALSE}
+#esto permite que R busque todos los ejecutables de este archivo en la carpeta donde está este archivo
+knitr::opts_knit$set(root.dir = ".")
+options(timeout = 300)
+```
+
+## Parte 1. Preparar el entorno de trabajo
+
+Primero, asegúrese de estar dentro de su proyecto de R (el que crearon en el taller anterior). Confirme dónde está:
+
+```{r}
+setwd("/Users/santi/Documents/2026-1/Proyecto_genbank_ejemplo")
+getwd()
+```
+
+Cree las carpetas del proyecto:
+
+```{r eval=FALSE}
+dir.create("data")
+dir.create("scripts")
+dir.create("figures")
+dir.create("output")
+```
+
+Instale y cargue los paquetes necesarios:
+
+```{r eval=FALSE}
+install.packages(c(
+  "rentrez",       # acceso a bases de datos NCBI (GenBank)
+  "ape",           # análisis de secuencias y genética de poblaciones
+  "seqinr",        # lectura y manipulación de secuencias
+  "geodata",       # descarga de datos WorldClim
+  "terra",         # manejo de datos raster (variables climáticas)
+  "tidyverse",     # manipulación y visualización de datos
+  "sf",            # datos espaciales
+  "rnaturalearth", # mapas base
+  "ggcorrplot",     # visualización de correlaciones
+  "msa",           # para el alineamiento de secuencias
+  "Biostrings"))  # para el alineamiento de secuencias
+```
+
+```{r message=FALSE, warning=FALSE}
+# ahora llamamos todas las librerías
+
+library(rentrez)
+library(ape)
+library(seqinr)
+library(geodata)
+library(terra)
+library(tidyverse)
+library(sf)
+library(rnaturalearth)
+library(ggcorrplot)
+library(msa)
+library(Biostrings)
+```
+
+------------------------------------------------------------------------
+
+## Parte 2. Descargar secuencias desde GenBank
+
+**GenBank** (<https://www.ncbi.nlm.nih.gov/genbank/>) es el repositorio de secuencias de ADN del NCBI. Antes de descargar desde R, explore la base de datos directamente en el navegador: busque `Drosophila melanogaster COI` y revise qué información está disponible en los registros.
+
+El paquete `rentrez` nos permite hacer esa misma búsqueda directamente desde R:
+
+```{r}
+# Buscar secuencias de COI de Drosophila melanogaster en GenBank (nucleótidos)
+busqueda <- entrez_search(db = "nucleotide",
+                          term = "Drosophila melanogaster[ORGN] 
+                          AND COI[Gene]  
+                          AND 500:700[SLEN] 
+                          NOT predicted[Title] 
+                          NOT unverified[Title]", 
+                          # [ORGN] = organism, [Gene] = gen de interés
+                          # [SLEN] = largo de las secuencias, entre 500-700
+                          # [Title] = que incluyan (o no) palabras en el título
+                          retmax = 500)  # número máximo de registros a traer
+
+#exploren el objeto resultante
+head(busqueda$ids)  # GI de cada registro descargado
+busqueda$count # = número de total registros encontrados (puede ser más del máximo establecidp en la búsqueda)
+busqueda$retmax # = número de resultados descargados
+busqueda$QueryTranslation # lo que genbank entendió de mi solicitud
+
+saveRDS(busqueda, "data/busqueda.rds") # esto me permite guardar localmente la búsqueda
+busqueda <- readRDS("data/busqueda.rds") # con esto accedo a mi búsqueda
+
+```
+
+Hasta ahora hemos obtenido un listado de las secuencias que cumplen con nuestros requisitos. Ahora, descarguemos esas secuencias en formato FASTA:
+
+```{r}
+# Descargar secuencias en formato FASTA
+# Dependiendo del largo de las secuencias (y del número de estas) a veces es buena idea descargar las secuencias en grupos pequeños. Como nuestras secuencias son cortas (<700pb), podemos descargar las ~300 sin sobrecargar el servidor!
+
+seqs_raw <- entrez_fetch(db = "nucleotide",
+                         id = busqueda$ids,
+                         rettype = "fasta", #formato fasta, es decir las secuencias
+                         retmode = "text")
+
+# Veamos los resultados:
+head(seqs_raw)
+
+# Guardamos el archivo FASTA en la carpeta data/
+writeLines(seqs_raw, "data/Dros_melCOI.fasta") # esta función permite guardar archivos de texto
+
+```
+
+También vamos a descargar los registros en formato GenBank que contiene los metadatos que vamos a utilizar más adelante: país, coordenadas, año de colecta...
+
+```{r}
+# Descargar registros completos (formato genbank) para extraer metadatos
+gb_raw <- entrez_fetch(db = "nucleotide",
+                       id = busqueda$ids,
+                       rettype = "gb", #formato genbank, es decir los metadatos
+                       retmode = "text")
+
+# Veamos los resultados:
+head(gb_raw)
+
+
+# Guardamos el archivo GenBank en la carpeta data/
+writeLines(gb_raw, "data/Dros_melCOI.gb")
+```
+
+#### Extracción de metadatos de los registros GenBank
+
+Busque en Genbank el 'Accesion number' = MW122888 y revise los metadatos asociados (deben ser los mismos que obtuvo en la primera parte del archivo .gb). Esa es información importante sobre el origen y características de las muestras. Vamos a extraer el país y las coordenadasm que es la información que vamos a utilizar más adelante: (para su proyecto puede revisar qué otros metadatos sería interesante revisar)
+
+```{r}
+# Dividir el texto por registros
+
+metadatos <- gb_raw %>%
+  str_split("(?=LOCUS\\s)", simplify = FALSE) %>%  # la estructura "(?=LOCUS\\s)" le indica a la función 'split' que quiero dividir el texto iniciando con la palabra 'LOCUS' seguido por un espacio '\\s' pero sin eliminar la palabra (eso hace el '?=')
+  unlist() %>%
+  as_tibble() %>%
+  dplyr::rename(registro = value) 
+
+# Veamos que metadatos obtuvimos:
+metadatos[3,1] #cada secuencia tiene todos los metadatos en una sola línea! Necesitmos organizar esos datos
+  
+# Filtrar los registros válidos, es excluímos líneas con pocos datos
+metadatos <- metadatos %>%
+  filter(nchar(registro) > 100) 
+  
+# Obtener campos específicos
+metadatos <- metadatos %>%
+  mutate(accession = str_extract(registro, "(?<=VERSION\\s{1,10})\\S+"),
+         localidad = str_extract(registro, '(?<=/geo_loc_name=")[^"]+'),
+         lat_lon = str_extract(registro, '(?<=/lat_lon=")[^"]+'))
+
+# Extraer datos de país. Revisen el archivo. Verán que la columna de 'localidad' contiene datos de país, seguido de más detalles geográficos. Pero queremos tener solo el país en una columna: 
+
+metadatos <- metadatos %>%
+  mutate(pais = str_extract(localidad, "^[^:]+")) # ^ - inicio del string
+# [^:] - cualquier cosa que no sea :
+# + - 1 o más caracteres 
+
+# 5. seleccionar columnas finales
+metadatos_limpio <- metadatos %>%
+  select(-registro)
+```
+
+Muchos registros no tienen coordenadas explícitas. Vamos a utilizar solo los que sí las tienen:
+
+```{r}
+# Extraer coordenadas (formato: "XX.XX N YY.YY E")
+metadatos_coord1 <- metadatos_limpio %>%
+  filter(!is.na(lat_lon)) %>% # eliminamos lo que no tenga datos
+  mutate(lat = as.numeric(str_extract(lat_lon, "[0-9.]+")),
+         lat = ifelse(str_detect(lat_lon, "S"), -lat, lat),
+         lon = as.numeric(str_extract(lat_lon, "(?<=\\s)[0-9.]+")),
+         lon = ifelse(str_detect(lat_lon, "W"), -lon, lon)) 
+
+# También se podría hacer con tidyverse:
+metadatos_coord2 <- metadatos_limpio %>%
+  filter(!is.na(lat_lon)) %>%
+  separate_wider_delim(lat_lon,
+                       delim = " ",
+                       names = c("lat", "lat_dir", "lon", "lon_dir"),
+                       cols_remove = FALSE) %>%
+  mutate(lat = as.numeric(lat),
+         lon = as.numeric(lon),
+         lat = if_else(lat_dir == "S", -lat, lat), 
+         lon = if_else(lon_dir == "W", -lon, lon))
+
+# Visualicemos el resultado
+head(metadatos_coord1)
+```
+
+Guardemos los metadatos:
+
+```{r}
+write.csv(metadatos_coord1, "data/Drosmel_metadatos.csv", row.names = TRUE)
+```
+
+------------------------------------------------------------------------
+
+## Parte 3. Descargar variables climáticas desde WorldClim
+
+**WorldClim** (<https://www.worldclim.org/>) es una base de datos de variables climáticas globales a alta resolución. Las variables más usadas son las **19 bioclimáticas (bio1–bio19)**, que resumen temperatura y precipitación de manera biológicamente relevante. Explore el sitio web y revise qué representa cada variable. Recuerde que la variable 'tiempo' en wordclim se refiere a:
+
+| Resolución  | Tamaño celda aprox. |
+|-------------|---------------------|
+| 10 minutes  | \~18–20 km          |
+| 5 minutes   | \~9–10 km           |
+| 2.5 minutes | \~4–5 km            |
+| 30 seconds  | \~1 km              |
+
+Descargamos las variables bioclimáticas con el paquete `geodata`:
+
+```{r}
+# Descargar variables bioclimáticas de WorldClim (resolución 10 min ~ 18 km)
+# res puede ser: 10, 5, 2.5 (minutos de grado). A mayor detalle, más pesado.
+bioclim <- worldclim_global(var = "bio", res = 10, path = "data/")
+
+# Visualicemos los datos que descargamos
+names(bioclim)  # 19 capas: bio1 a bio19
+```
+
+Las capas que vamos a utilizadar para el proyecto son: - **bio1**: Temperatura media anual (°C × 10) - **bio4**: Estacionalidad de temperatura (coef. de variación) - **bio12**: Precipitación anual (mm) - **bio15**: Estacionalidad de precipitación
+
+Ahora extraemos los valores climáticos para las coordenadas de nuestros registros de GenBank:
+
+```{r}
+# Convertir coordenadas a objeto espacial
+puntos_sf <- st_as_sf(metadatos_coord1,
+                      coords = c("lon", "lat"),
+                      crs = 4326)
+
+puntos_vect <- vect(puntos_sf)
+
+# Extraer valores del raster en los puntos
+valores_bio <- terra::extract(bioclim, puntos_vect)
+
+# Combinar con los metadatos
+datos_clima <- bind_cols(metadatos_coord1, valores_bio) %>%
+  select(-ID)  # columna generada por terra que no necesaria
+
+head(datos_clima)
+```
+
+Recuerden que `bio1` viene en décimas de grado (×10) y `bio4` está también en escala de 100. Para corregir las unidades, entonces hacemos:
+
+```{r}
+datos_clima <- datos_clima %>%
+  mutate(temp_media = wc2.1_10m_bio_1 / 10,   # temperatura media anual en °C
+         estac_temp = wc2.1_10m_bio_4 / 100,  # estacionalidad temperatura
+         precip_anual = wc2.1_10m_bio_12,      # precipitación anual en mm
+         estac_precip = wc2.1_10m_bio_15)     # estacionalidad precipitación
+
+datos_clima_limpios <- datos_clima %>%
+  select(accession, localidad, pais, lat, lon, temp_media, estac_temp,
+         precip_anual, estac_precip)
+```
+
+Para ver todas las escalas de cada una de las variables (1-19), vean el 'material suplementario' al final del archivo.
+
+Guardemos ambos sets de datos:
+
+```{r}
+write.csv(datos_clima, "data/Drosmel_Totalclima.csv", row.names = TRUE)
+write.csv(datos_clima_limpios, "data/Drosmel_climaLimpio.csv", 
+          row.names = TRUE)
+```
+
+------------------------------------------------------------------------
+
+## Parte 4. Calcular diversidad genética
+
+Ahora necesitamos una medida de diversidad genética por localidad o región. Vamos a calcular la **diversidad de nucleótidos (π)** y el **número de haplotipos** por país/región utilizando el paquete `ape`.
+
+Primero, leemos las secuencias FASTA:
+
+```{r}
+# Leer las secuencias
+seqs_fasta <- readDNAStringSet("data/Dros_melCOI.fasta")
+
+```
+
+El objeto 'seqs_fasta' es una lista de secuencias no alineadas. Empecemos por alinearlas para poder calcular las distancias genéticas entre ellas.
+
+```{r}
+alineamiento <- msa(seqs_fasta, method = "ClustalW")  # esto puede demorarse un ratico. Hora de un break de 15min!
+
+seq_matriz <- as.DNAbin(alineamiento) # convertimos el alineamiento en una matriz
+dim(seq_matriz)
+rownames(seq_matriz)
+
+# PHYLIP, que es el formato en el que vamos a guardar la matriz solo permite hasta 10 caracteres en el nombre de cada secuencia, entonces vamos a recortar el nombre a solo el número de GenBank:
+
+rownames(seq_matriz) <- substr(rownames(seq_matriz), 1, 10)
+rownames(seq_matriz)
+ 
+#solo para profe:
+write.dna(seq_matriz,
+          file = "data/Drosmel_matriz.phy",
+          format = "sequential")
+
+#Para empezar desde la matriz
+seq_matriz <- read.dna(file = "~/2026-1/Drosmel_matriz.phy",
+                       format = "sequential")
+
+```
+
+Calculamos la diversidad de nucleótidos global (π):
+
+```{r}
+# Matriz de distancias entre secuencias (modelo Felsenstein 84)
+dist_seqs <- dist.dna(seq_matriz, model = "F84", pairwise.deletion = TRUE)
+
+# Diversidad de nucleótidos promedio (pi)
+pi_global <- mean(as.vector(dist_seqs), na.rm = TRUE)
+pi_global
+```
+
+Ahora calculamos π por país. Para esto necesitamos cruzar los IDs de las secuencias con los metadatos:
+
+```{r}
+# 1. Crear tibble con secuencias
+seqs_tbl <- tibble(accession = rownames(seq_matriz),
+                   seq = split(seq_matriz, row(seq_matriz)))
+
+# 2. Unir con metadatos
+datos_comb <- seqs_tbl %>%
+  left_join(metadatos_coord1, by = "accession")
+
+# 3. Filtrar países con al menos 3 secuencias
+datos_filtrados <- datos_comb %>%
+  filter(!is.na(pais)) %>%
+  group_by(pais) %>%
+  filter(n() >= 3) %>%
+  ungroup()
+
+# 4. Calcular diversidad genética (π) por país
+diversidad_pais <- datos_filtrados %>%
+  group_by(pais) %>%
+  summarise(n_seqs = n(),
+            pi = {idx <- match(accession, rownames(seq_matriz))
+            sub_matrix <- seq_matriz[idx, ]
+            dist_sub <- dist.dna(sub_matrix, model = "K80", 
+                                 pairwise.deletion = TRUE)
+            mean(as.vector(dist_sub), na.rm = TRUE)
+    },
+    .groups = "drop")
+
+print(diversidad_pais)
+```
+
+Guarde los resultados:
+
+```{r}
+write.csv(diversidad_pais, "output/Drosmel_divnuc_pais.csv", row.names = TRUE)
+```
+
+------------------------------------------------------------------------
+
+## Parte 5. Análisis Exploratorio de Datos (EDA)
+
+Ahora que tenemos las dos piezas — diversidad genética y variables climáticas — vamos a explorar si existe alguna relación.
+
+### 5.1 Promediar variables climáticas por país
+
+```{r}
+clima_pais <- datos_clima %>%
+  group_by(pais) %>%
+  summarise(
+    temp_media_prom = mean(temp_media, na.rm = TRUE),
+    precip_anual_prom = mean(precip_anual, na.rm = TRUE),
+    estac_temp_prom = mean(estac_temp, na.rm = TRUE),
+    estac_precip_prom = mean(estac_precip, na.rm = TRUE),
+    n_puntos = n()
+  ) %>%
+  filter(!is.na(pais))
+
+head(clima_pais)
+```
+
+Unimos con la diversidad:
+
+```{r}
+datos_analisis <- inner_join(diversidad_pais, clima_pais, by = "pais")
+print(datos_analisis)
+```
+
+### 5.2 Visualización: diversidad vs. temperatura
+
+```{r}
+p1 <- ggplot(datos_analisis, aes(x = temp_media_prom, y = pi, label = pais)) +
+  geom_point(aes(size = n_seqs), color = "#2E86AB", alpha = 0.8) +
+  geom_text(vjust = -0.8, size = 3.5) +
+  geom_smooth(method = "lm", se = TRUE, color = "#E84855", linetype = "dashed") +
+  labs(x = "Temperatura media anual (°C)",
+    y = "Diversidad de nucleótidos (π)",
+    size = "N secuencias") +
+  theme_minimal(base_size = 7)
+
+p1
+ggsave("figures/Drosmeldivgen-temp.png", p1, 
+       width = 8, height = 6, dpi = 300) # para guardar su figura
+```
+
+### 5.3 Visualización: diversidad vs. precipitación
+
+```{r}
+p2 <- ggplot(datos_analisis, aes(x = precip_anual_prom, y = pi, label = pais)) +
+  geom_point(aes(size = n_seqs), color = "#A23B72", alpha = 0.8) +
+  geom_text(vjust = -0.8, size = 3.5) +
+  geom_smooth(method = "lm", se = TRUE, color = "#F18F01", linetype = "dashed") +
+  labs(x = "Precipitación anual (mm)",
+    y = "Diversidad de nucleótidos (π)",
+    size = "N secuencias") +
+  theme_minimal(base_size = 7)
+
+p2
+ggsave("figures/Drosmeldivgen-prec.png", p2, 
+       width = 8, height = 6, dpi = 300)
+```
+
+### 5.4 Mapa de las localidades coloreado por diversidad
+
+```{r}
+# Unir diversidad con los datos de coordenadas individuales
+datos_mapa <- datos_clima %>%
+  left_join(select(diversidad_pais, pais, pi), by = "pais") %>%
+  filter(!is.na(pi))
+
+# Mapa base
+mundo <- ne_countries(returnclass = "sf", scale = "medium")
+
+p3 <- ggplot() +
+  geom_sf(data = mundo, fill = "grey90", color = "grey60", size = 0.3) +
+  geom_point(data = datos_mapa,
+             aes(x = lon, y = lat, color = pi),
+             size = 3, alpha = 0.8) +
+  scale_color_gradient2(
+    low = "#3A86FF", mid = "#FFBE0B", high = "#FB5607",
+    midpoint = median(datos_mapa$pi, na.rm = TRUE),
+    name = "π (diversidad\nnucleotídica)") +
+  labs(x = "Longitud", y = "Latitud") +
+  theme_bw(base_size = 7)
+
+p3
+ggsave("figures/Drosmelmapa_div.png", p3, 
+       width = 10, height = 6, dpi = 300)
+```
+
+## Parte 6. Actualizar el repositorio en GitHub
+
+Ustedes han generado varios archivos: datos crudos, metadatos, índices de diversidad, y figuras. Antes de subir, revise que su README.md describe el proyecto correctamente.
+
+Desde el terminal de RStudio:
+
+``` bash
+# Verificar estado de los archivos
+git status
+
+# Agregar todos los archivos nuevos/modificados
+git add data/ output/ figures/ scripts/
+
+# Crear el commit con un mensaje descriptivo
+git commit -m "Miniproyecto 1: datos GenBank, WorldClim, y EDA diversidad vs. clima"
+
+# Subir al repositorio remoto
+git push
+```
+
+O puede hacerlo desde R con el paquete `gert` (alternativa a usethis para commits desde código):
+
+```{r eval=FALSE}
+install.packages("gert")
+library(gert)
+
+git_add(".")
+git_commit("Miniproyecto 1: datos GenBank, WorldClim, y EDA diversidad vs. clima")
+git_push()
+```
+
+------------------------------------------------------------------------
+
+## Preguntas para su miniproyecto independiente
+
+Ahora es su turno. Elija una especie de su interés y formule una pregunta de investigación sobre diversidad genética y clima. Considere:
+
+1.  **¿Qué gen o marcador usará?** (COI, matK, rbcL, ITS, etc.)
+2.  **¿Tiene suficientes secuencias con metadatos de localidad en GenBank?** (verifique antes de empezar)
+3.  **¿Qué variables bioclimáticas son más relevantes para su especie?** (un endotermo vs. un ectotermo responde distinto a la temperatura)
+4.  **¿Qué escala geográfica tiene sentido?** (continental, regional, nacional)
+5.  **¿Cuál es su hipótesis?** (e.g., poblaciones en climas más estacionales tendrán mayor diversidad)
+
+Documente todo en su propio archivo .Rmd y suba el proyecto completo a GitHub.
+
+#### Material suplementario
+
+| Código | Variable | Descripción | Unidad original (WorldClim) | Conversión | Unidad final |
+|-----------|------------|-----------------|-----------|-----------|-----------|
+| BIO1 | Annual Mean Temperature | Temperatura media anual | °C × 10 | ÷ 10 | °C |
+| BIO2 | Mean Diurnal Range | Rango diurno medio (mean max temp − min temp) | °C × 10 | ÷ 10 | °C |
+| BIO3 | Isothermality | (BIO2 / BIO7) × 100 | adimensional | — | \% |
+| BIO4 | Temperature Seasonality | Desviación estándar de temperatura | SD × 100 | ÷ 100 | °C |
+| BIO5 | Max Temperature of Warmest Month | Temp máxima del mes más cálido | °C × 10 | ÷ 10 | °C |
+| BIO6 | Min Temperature of Coldest Month | Temp mínima del mes más frío | °C × 10 | ÷ 10 | °C |
+| BIO7 | Temperature Annual Range | BIO5 − BIO6 | °C × 10 | ÷ 10 | °C |
+| BIO8 | Mean Temperature of Wettest Quarter | Temp media trimestre más húmedo | °C × 10 | ÷ 10 | °C |
+| BIO9 | Mean Temperature of Driest Quarter | Temp media trimestre más seco | °C × 10 | ÷ 10 | °C |
+| BIO10 | Mean Temperature of Warmest Quarter | Temp media trimestre más cálido | °C × 10 | ÷ 10 | °C |
+| BIO11 | Mean Temperature of Coldest Quarter | Temp media trimestre más frío | °C × 10 | ÷ 10 | °C |
+| BIO12 | Annual Precipitation | Precipitación anual total | mm | — | mm |
+| BIO13 | Precipitation of Wettest Month | Precipitación mes más húmedo | mm | — | mm |
+| BIO14 | Precipitation of Driest Month | Precipitación mes más seco | mm | — | mm |
+| BIO15 | Precipitation Seasonality | Coeficiente de variación (%) | \% | — | \% |
+| BIO16 | Precipitation of Wettest Quarter | Precipitación trimestre más húmedo | mm | — | mm |
+| BIO17 | Precipitation of Driest Quarter | Precipitación trimestre más seco | mm | — | mm |
+| BIO18 | Precipitation of Warmest Quarter | Precipitación trimestre más cálido | mm | — | mm |
+| BIO19 | Precipitation of Coldest Quarter | Precipitación trimestre más frío | mm | — | mm |
